@@ -1,0 +1,123 @@
+---
+layout: layouts/base.vto
+title: Kontakt Zahnarzt Schwerte — Termin bei Ihrer Zahnarztpraxis
+description: Kontakt zur Zahnarztpraxis in Schwerte — Adresse, Telefon, E-Mail und Terminwunsch für Ihre zahnmedizinische Behandlung.
+url: /kontakt-termin/
+---
+
+<section class="page-hero">
+  <div class="page-hero__bg"></div>
+  <div class="container container--wide page-hero__inner">
+    <nav class="page-hero__breadcrumb reveal" aria-label="Breadcrumb">
+      <a href="/">Startseite</a>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+      <span>Kontakt &amp; Termin</span>
+    </nav>
+    <div class="page-hero__grid">
+      <div class="reveal">
+        <span class="section-label" style="display: flex; margin-bottom: 2rem;">Kontakt</span>
+        <h1 class="page-hero__title">Kontakt und<br><em>Termin.</em></h1>
+      </div>
+      <aside class="page-hero__aside reveal">
+        <p>
+          Sie möchten einen Termin vereinbaren oder haben Fragen zu einer Behandlung? Unser Praxisteam ist gerne für Sie da — telefonisch während der Sprechzeiten oder per E-Mail.
+        </p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container--wide">
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <div class="contact-info__item">
+          <span class="contact-info__label">Adresse</span>
+          <span class="contact-info__value">{{ contact.street }}<br>{{ contact.zip }} {{ contact.city }}</span>
+        </div>
+        <div class="contact-info__item">
+          <span class="contact-info__label">Telefon</span>
+          <a href="tel:{{ contact.phone_href }}" class="contact-info__value">{{ contact.phone }}</a>
+        </div>
+        <div class="contact-info__item">
+          <span class="contact-info__label">E-Mail</span>
+          <a href="mailto:{{ contact.email }}" class="contact-info__value" style="font-size: var(--text-md); word-break: break-all;">{{ contact.email }}</a>
+        </div>
+        <div class="contact-info__item">
+          <span class="contact-info__label">Sprechzeiten</span>
+          <div style="display: flex; flex-direction: column; gap: 0.5rem; margin-top: 0.25rem;">
+            {{ for h of contact.hours }}
+              <div style="display: flex; justify-content: space-between; font-size: var(--text-sm); color: var(--color-ink-soft);">
+                <span>{{ h.day }}</span>
+                <span style="color: var(--color-primary); font-weight: 500;">{{ h.time }}</span>
+              </div>
+            {{ /for }}
+          </div>
+        </div>
+
+        <div class="btn-group" style="margin-top: 1rem;">
+          <a href="tel:{{ contact.phone_href }}" class="btn btn--primary">
+            Jetzt anrufen
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          </a>
+          <a href="mailto:{{ contact.email }}" class="btn btn--ghost">E-Mail schreiben</a>
+        </div>
+      </div>
+
+      <div class="contact-map reveal" id="contactMap">
+        <button type="button" class="contact-map__cover" id="contactMapCover" aria-label="Interaktive Karte laden">
+          <div class="contact-map__placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span class="contact-map__label">Karte laden</span>
+            <span class="contact-map__hint">
+              Beim Klick wird eine Verbindung zu OpenStreetMap hergestellt.<br>
+              Dadurch können Daten an OSM übertragen werden.
+            </span>
+          </div>
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt">
+  <div class="container container--wide">
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start;">
+      <div class="reveal">
+        <span class="section-label" style="display: flex; margin-bottom: 1.75rem;">Ihr erster Besuch</span>
+        <h2 style="font-size: var(--text-3xl); color: var(--color-primary); font-variation-settings: 'opsz' 144, 'SOFT' 30; letter-spacing: var(--tracking-tighter); line-height: var(--leading-tight); max-width: 14ch;">
+          Was Sie zum Termin<br><em style="font-style: italic; color: var(--color-accent); font-variation-settings: 'opsz' 144, 'SOFT' 100;">mitbringen</em> sollten.
+        </h2>
+      </div>
+      <div class="reveal">
+        <ul class="feature-split__list" style="margin-top: 0;">
+          <li>Versichertenkarte</li>
+          <li>Vorhandene Vorbefunde (falls verfügbar)</li>
+          <li>Medikamentenliste, falls relevant</li>
+          <li>Fragen oder Wünsche zur Behandlung</li>
+        </ul>
+        <p style="font-size: var(--text-sm); color: var(--color-ink-muted); margin-top: 1.5rem; line-height: var(--leading-relaxed);">
+          Bei umfangreicheren Beratungen nehmen wir uns Zeit für Ihre Fragen — planen Sie bitte etwas mehr Zeit ein als für eine reine Kontrolle.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container container--wide">
+    <div class="reveal" style="text-align: center; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; max-width: 42rem; margin: 0 auto;">
+      <span class="section-label">Gut erreichbar</span>
+      <h2 style="font-size: var(--text-3xl); color: var(--color-primary); font-variation-settings: 'opsz' 144, 'SOFT' 30; letter-spacing: var(--tracking-tighter); line-height: var(--leading-tight);">
+        Auch für Patienten aus<br><em style="font-style: italic; color: var(--color-accent); font-variation-settings: 'opsz' 144, 'SOFT' 100;">der Region.</em>
+      </h2>
+      <p style="color: var(--color-ink-soft);">
+        Unsere Praxis befindet sich in zentraler Lage in Schwerte und ist auch für Patienten aus Dortmund, Hagen, Iserlohn, Unna, Holzwickede, Menden, Fröndenberg/Ruhr, Hemer und Herdecke gut erreichbar.
+      </p>
+      <a href="/einzugsgebiet/" class="btn btn--ghost">Einzugsgebiet ansehen</a>
+    </div>
+  </div>
+</section>

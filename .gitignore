@@ -1,0 +1,35 @@
+# Lume build output
+_site/
+
+# Lume cache
+.lume/
+_cache/
+
+# Deno
+.deno/
+
+# Claude Code session
+.claude/
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+*.tmp
+.cache/
+
+# Node (not used, safety net)
+node_modules/
+
+# Local env
+.env
+.env.local

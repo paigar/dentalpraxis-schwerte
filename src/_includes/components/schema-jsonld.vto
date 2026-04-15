@@ -1,0 +1,112 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dentist",
+  "@id": "{{ site.url }}/#dentist",
+  "name": "{{ site.name }}",
+  "legalName": "{{ site.legal_name }}",
+  "description": "Moderne Zahnarztpraxis in Schwerte mit Schwerpunkten in Implantologie, Zahnersatz, ästhetischer Zahnmedizin und einfühlsamer Betreuung von Angstpatienten.",
+  "url": "{{ site.url }}",
+  "telephone": "{{ contact.phone_href }}",
+  "email": "{{ contact.email }}",
+  "image": [
+    "{{ site.url }}/assets/photos/hero-01-praxis-exterior.jpg",
+    "{{ site.url }}/assets/photos/practice-reception.jpg",
+    "{{ site.url }}/assets/photos/hero-02-treatment-room.jpg"
+  ],
+  "logo": "{{ site.url }}/assets/favicon.svg",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "{{ contact.street }}",
+    "postalCode": "{{ contact.zip }}",
+    "addressLocality": "{{ contact.city }}",
+    "addressRegion": "Nordrhein-Westfalen",
+    "addressCountry": "DE"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 51.4430,
+    "longitude": 7.5710
+  },
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "08:00",
+      "closes": "19:00"
+    }
+  ],
+  "priceRange": "€€",
+  "currenciesAccepted": "EUR",
+  "paymentAccepted": "Cash, Credit Card, Debit Card, EC-Karte, Private Krankenversicherung, Gesetzliche Krankenversicherung",
+  "medicalSpecialty": [
+    "Dentistry",
+    "CosmeticDentistry",
+    "Orthodontic",
+    "Prosthodontic"
+  ],
+  "availableService": [
+    {
+      "@type": "MedicalProcedure",
+      "name": "Zahnimplantate",
+      "url": "{{ site.url }}/implantate-schwerte/",
+      "procedureType": "SurgicalProcedure"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Zahnersatz",
+      "url": "{{ site.url }}/zahnersatz-schwerte/"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Ästhetische Zahnmedizin",
+      "url": "{{ site.url }}/aesthetische-zahnmedizin-schwerte/"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Veneers",
+      "url": "{{ site.url }}/veneers-schwerte/"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Bleaching",
+      "url": "{{ site.url }}/bleaching-schwerte/"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Aligner",
+      "url": "{{ site.url }}/aligner-schwerte/"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Prophylaxe / Professionelle Zahnreinigung",
+      "url": "{{ site.url }}/prophylaxe-schwerte/"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Vollnarkose / Sedierung",
+      "url": "{{ site.url }}/vollnarkose-zahnarzt-schwerte/"
+    },
+    {
+      "@type": "MedicalProcedure",
+      "name": "Einfühlsame Behandlung für Angstpatienten",
+      "url": "{{ site.url }}/angstpatienten-schwerte/"
+    }
+  ],
+  "areaServed": [
+    { "@type": "City", "name": "Schwerte" },
+    { "@type": "City", "name": "Dortmund" },
+    { "@type": "City", "name": "Hagen" },
+    { "@type": "City", "name": "Iserlohn" },
+    { "@type": "City", "name": "Unna" },
+    { "@type": "City", "name": "Holzwickede" },
+    { "@type": "City", "name": "Menden" },
+    { "@type": "City", "name": "Fröndenberg/Ruhr" },
+    { "@type": "City", "name": "Hemer" },
+    { "@type": "City", "name": "Herdecke" }
+  ],
+  "hasMap": "https://www.openstreetmap.org/?mlat=51.4430&mlon=7.5710#map=17/51.4430/7.5710",
+  "isAcceptingNewPatients": true,
+  "knowsLanguage": ["de", "tr"]
+}
+</script>

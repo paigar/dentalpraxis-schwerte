@@ -1,0 +1,59 @@
+<footer class="site-footer">
+  <div class="container container--wide">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <div class="logo-text">
+          <span class="logo-text__primary">Dental Praxis</span>
+          <span class="logo-text__sub">Schwerte — est. 2000</span>
+        </div>
+        <p class="site-footer__tagline">Moderne Zahnmedizin mit <em>persönlicher</em> Betreuung.</p>
+        <address class="site-footer__contact" style="font-style: normal;">
+          {{ contact.street }}<br>
+          {{ contact.zip }} {{ contact.city }}<br>
+          <a href="tel:{{ contact.phone_href }}">Tel. {{ contact.phone }}</a><br>
+          <a href="mailto:{{ contact.email }}">{{ contact.email }}</a>
+        </address>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul>
+          {{ for item of footer_col2 }}
+            <li><a href="{{ item.url }}">{{ item.text }}</a></li>
+          {{ /for }}
+        </ul>
+      </div>
+
+      <div>
+        <h4>Informationen</h4>
+        <ul>
+          {{ for item of footer_col3 }}
+            <li><a href="{{ item.url }}">{{ item.text }}</a></li>
+          {{ /for }}
+        </ul>
+      </div>
+
+      <div>
+        <h4>Für Patienten aus</h4>
+        <ul>
+          {{ for region of regions }}
+            <li><a href="{{ region.url }}">{{ region.name }}</a></li>
+          {{ /for }}
+        </ul>
+      </div>
+    </div>
+
+    <div class="site-footer__xl-type">
+      Dental <em>Praxis</em> Schwerte
+    </div>
+
+    <div class="site-footer__bottom">
+      <div>© {{ "now" |> date("yyyy") }} {{ site.name }} — Alle Rechte vorbehalten</div>
+      <div class="site-footer__legal">
+        <a href="/impressum/">Impressum</a>
+        <a href="/datenschutz/">Datenschutz</a>
+        <a href="/einzugsgebiet/">Einzugsgebiet</a>
+      </div>
+    </div>
+  </div>
+</footer>

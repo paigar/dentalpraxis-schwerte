@@ -1,0 +1,34 @@
+<section class="cta-section">
+  <div class="container container--narrow">
+    <div class="cta-section__inner reveal">
+      <span class="section-label">Ihr nächster Schritt</span>
+      <h2 class="cta-section__heading">
+        {{ ctaHeading || "Jetzt Termin in Schwerte <em>anfragen.</em>" }}
+      </h2>
+      <p class="cta-section__text">
+        Unser Team ist gerne für Sie da und begleitet Sie mit persönlicher Beratung und moderner Zahnmedizin.
+      </p>
+      <div class="btn-group" style="justify-content: center;">
+        <a href="/kontakt-termin/" class="btn btn--primary">
+          Termin anfragen
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <a href="tel:{{ contact.phone_href }}" class="btn btn--ghost">Jetzt anrufen</a>
+      </div>
+      <dl class="cta-section__contacts">
+        <div class="cta-section__contact">
+          <dt>Telefon</dt>
+          <dd>{{ contact.phone }}</dd>
+        </div>
+        <div class="cta-section__contact">
+          <dt>E-Mail</dt>
+          <dd style="font-size: var(--text-base);">{{ contact.email }}</dd>
+        </div>
+        <div class="cta-section__contact">
+          <dt>Adresse</dt>
+          <dd style="font-size: var(--text-base);">{{ contact.street }}, {{ contact.zip }} {{ contact.city }}</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang }}">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} | {{ site.name }}</title>
+  <meta name="description" content="{{ description }}">
+
+  {{# Canonical URL — auto-generated from page url #}}
+  <link rel="canonical" href="{{ site.url }}{{ url }}">
+
+  {{# Open Graph / Facebook #}}
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ site.url }}{{ url }}">
+  <meta property="og:title" content="{{ title }} | {{ site.name }}">
+  <meta property="og:description" content="{{ description }}">
+  <meta property="og:site_name" content="{{ site.name }}">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:image" content="{{ site.url }}{{ ogImage || "/assets/photos/hero-01-praxis-exterior.jpg" }}">
+  <meta property="og:image:width" content="928">
+  <meta property="og:image:height" content="1232">
+  <meta property="og:image:alt" content="{{ ogImageAlt || "Dental Praxis Schwerte — Außenansicht" }}">
+
+  {{# Twitter Card #}}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="{{ title }} | {{ site.name }}">
+  <meta name="twitter:description" content="{{ description }}">
+  <meta name="twitter:image" content="{{ site.url }}{{ ogImage || "/assets/photos/hero-01-praxis-exterior.jpg" }}">
+
+  {{# Font preload — critical for LCP #}}
+  <link rel="preload" href="/assets/fonts/fraunces-normal-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/fonts/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  {{# LCP image preload — only on pages that set lcpImage #}}
+  {{ if lcpImage }}<link rel="preload" as="image" href="{{ lcpImage }}" fetchpriority="high">{{ /if }}
+
+  <link rel="stylesheet" href="/css/styles.css">
+
+  <meta name="theme-color" content="#1B3328">
+  {{# favicon tags auto-injected by Lume favicon plugin #}}
+
+  {{# Schema.org JSON-LD — Dentist/LocalBusiness #}}
+  {{ include "components/schema-jsonld.vto" }}
+</head>
+<body>
+  {{ include "components/header.vto" }}
+
+  <main id="main">
+    {{ content }}
+  </main>
+
+  {{ include "components/footer.vto" }}
+  {{ include "components/mobile-menu.vto" }}
+
+  <script src="/assets/js/main.js" defer></script>
+
+  {{# Matomo Image Tracker — cookieless, no consent required #}}
+  <noscript><img referrerpolicy="no-referrer-when-downgrade" src="https://stats.idenautas.work/matomo.php?idsite=4&rec=1" style="border:0" alt="" /></noscript>
+  <img referrerpolicy="no-referrer-when-downgrade" src="https://stats.idenautas.work/matomo.php?idsite=4&rec=1" style="border:0;position:absolute;left:-9999px" alt="" aria-hidden="true" />
+</body>
+</html>

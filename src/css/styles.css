@@ -1,0 +1,10 @@
+/* ==========================================================================
+   Dental Praxis Schwerte — Main Stylesheet
+   ========================================================================== */
+
+@import "./fonts.css";
+@import "./tokens.css";
+@import "./base.css";
+@import "./layouts.css";
+@import "./components.css";
+@import "./pages.css";
