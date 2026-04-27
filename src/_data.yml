@@ -18,6 +18,10 @@ contact:
     - day: "Samstag"
       time: "Nach Vereinbarung"
 
+social:
+  facebook: "https://www.facebook.com/dentalpraxisschwerte"
+  instagram: "https://www.instagram.com/dentalpraxis_schwerte/"
+
 nav_primary:
   - text: "Startseite"
     url: "/"
@@ -38,6 +42,12 @@ nav_primary:
         url: "/bleaching-schwerte/"
       - text: "Aligner"
         url: "/aligner-schwerte/"
+      - text: "Füllungen"
+        url: "/fuellungen-schwerte/"
+      - text: "Wurzelbehandlung / Endodontie"
+        url: "/wurzelbehandlung-schwerte/"
+      - text: "Parodontologie"
+        url: "/parodontologie-schwerte/"
       - text: "Prophylaxe"
         url: "/prophylaxe-schwerte/"
       - text: "Vollnarkose / Sedierung"
